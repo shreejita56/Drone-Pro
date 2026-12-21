@@ -60,7 +60,7 @@ So First I added fillzone onto the PCB . 3.3V on top and gnd on bottom then one 
 <br>
 
  ## December  21  -  2.0 hour
-### added the Fill zones / solved all the errors and DRC the board 
+###  Making the CAD for the drone
 
 So I designed a basic CAD for my PCB /drone . I designed it simple and light weight while still it could properly connect with the PCB and the motor <br> <img width="1052" height="607" alt="Screenshot 2026-12-21 224414" src="https://github.com/user-attachments/assets/3e375456-8eb3-401a-927a-166bb3865b39" />
 <br> <img width="937" height="512" alt="Screenshot 2026-12-21 224428" src="https://github.com/user-attachments/assets/3992a52a-d2e5-4235-9dbc-babd464c39cf" />
@@ -74,4 +74,12 @@ So I organized ever important file related to the project and pushed it onto git
 <br>
 
 
-
+### Doing a bit of research  - 3.5 hour
+### making the schematics  -   4 hour
+### finalizing  the schematics (adding the IMU ,Barometer, motor amplifier circuit )  -  4.5 hour
+### Making the PCB layout  -  4.25 hour
+### Routing the PCB   -  5.0 hour
+### added the Fill zones / solved all the errors and DRC the board -  2.25 hour
+### Making the CAD for the drone -  2.0 hour
+### added everthing to  github and BOM/README -  0.75 hour
+### Total - 26.0  hour
