@@ -42,6 +42,22 @@ So I started making the layout for the PCB , first I organized all the component
  <br><img width="882" height="680" alt="Screenshot 2026-12-21 211936" src="https://github.com/user-attachments/assets/dd5e6e87-39d2-469a-89bf-76531ac5ad68" />
  <br>
 
+## December  21  -  5.0 hour
+### Routing the PCB 
+
+So I started routing the differential pair first <br> <img width="547" height="616" alt="Screenshot 2026-12-21 214732" src="https://github.com/user-attachments/assets/3c69bfc1-0e12-4665-8130-24300c7cbf88" />
+<br>
+then I routed all the circuits connected it with proper 5V power and checked each connections and this is how the PCB looks now <br><img width="802" height="755" alt="Screenshot 2026-12-21 215651" src="https://github.com/user-attachments/assets/5239fee1-95c8-4f81-8efc-8c615e1fa3f4" />
+<br>
+and then at the end I connected everything to the ESP32 . I had to make multiple routs changes while I was routing and had to do it in multiple places but ya now this is how the PCB looks <br> <img width="570" height="636" alt="Screenshot 2026-12-21 214248" src="https://github.com/user-attachments/assets/a517b826-659b-494e-a6b8-6832179ce863" />
+<br>  <img width="808" height="757" alt="Screenshot 2026-12-21 220204" src="https://github.com/user-attachments/assets/abe221fb-ba89-47ea-80cb-ae11afc89ec9" />
+<br>
+
+ ## December  21  -  2.75 hour
+### added the Fill zones / solved all the errors and DRC the board 
+So First I added fillzone onto the PCB . 3.3V on top and gnd on bottom then one by one I solved all the disconnections first  then I DRC the board and still there were few erros . So I solved them then I removed the fillzone from under the IMU and barometer and near the connection hole and this is how the PCB looks <br> <img width="533" height="593" alt="image" src="https://github.com/user-attachments/assets/76aa8935-c048-40a1-bd13-5ac19e917dca" />
+<br> <img width="917" height="757" alt="image" src="https://github.com/user-attachments/assets/957b305f-7ad2-4710-95ee-4d953c642ed8" />
+<br>
 
 
 
