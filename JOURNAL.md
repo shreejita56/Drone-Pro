@@ -6,3 +6,4 @@ Barometer :- BMP280
 3.3V Regulator  :- AP63203WU
 5V Regulator :- MT3608
 amplifier (MOSFET):- AO3400A
+<img width="552" height="850" alt="ao3400a-pnp-transistor-30-v-f41537c2" src="https://github.com/user-attachments/assets/2eb1db1d-fcf0-47c1-9cc7-5d1dbd2852e9" />
