@@ -67,6 +67,11 @@ So I designed a basic CAD for my PCB /drone . I designed it simple and light wei
 <br>
 
  ## December  21  -  0.75 hour
-### 
+### added everthing to  github and BOM/README
+So I organized ever important file related to the project and pushed it onto github then I made the BOM.csv and then made the proper readme 
 
-<br><br><br><br>
+<br><img width="1876" height="892" alt="image" src="https://github.com/user-attachments/assets/82fd88fd-540c-4d17-87a8-2175585ce292" />
+<br>
+
+
+
