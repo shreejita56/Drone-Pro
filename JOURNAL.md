@@ -53,12 +53,20 @@ and then at the end I connected everything to the ESP32 . I had to make multiple
 <br>  <img width="808" height="757" alt="Screenshot 2026-12-21 220204" src="https://github.com/user-attachments/assets/abe221fb-ba89-47ea-80cb-ae11afc89ec9" />
 <br>
 
- ## December  21  -  2.75 hour
+ ## December  21  -  2.25 hour
 ### added the Fill zones / solved all the errors and DRC the board 
 So First I added fillzone onto the PCB . 3.3V on top and gnd on bottom then one by one I solved all the disconnections first  then I DRC the board and still there were few erros . So I solved them then I removed the fillzone from under the IMU and barometer and near the connection hole and this is how the PCB looks <br> <img width="533" height="593" alt="image" src="https://github.com/user-attachments/assets/76aa8935-c048-40a1-bd13-5ac19e917dca" />
 <br> <img width="917" height="757" alt="image" src="https://github.com/user-attachments/assets/957b305f-7ad2-4710-95ee-4d953c642ed8" />
 <br>
 
+ ## December  21  -  2.0 hour
+### added the Fill zones / solved all the errors and DRC the board 
 
+So I designed a basic CAD for my PCB /drone . I designed it simple and light weight while still it could properly connect with the PCB and the motor <br> <img width="1052" height="607" alt="Screenshot 2026-12-21 224414" src="https://github.com/user-attachments/assets/3e375456-8eb3-401a-927a-166bb3865b39" />
+<br> <img width="937" height="512" alt="Screenshot 2026-12-21 224428" src="https://github.com/user-attachments/assets/3992a52a-d2e5-4235-9dbc-babd464c39cf" />
+<br>
+
+ ## December  21  -  0.75 hour
+### 
 
 <br><br><br><br>
