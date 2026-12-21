@@ -35,6 +35,13 @@ then after that I made the Barometer circuit <br><img width="241" height="277" a
 then I updated the ESP32 with all the new connections and this is how it looks <br> <img width="336" height="392" alt="image" src="https://github.com/user-attachments/assets/69add496-2ea7-4f8d-99c5-b9590f54a8b2" />
 <br>
 
+## December  20  -  4.25 hour
+### Making the PCB layout 
+
+So I started making the layout for the PCB , first I organized all the components to it's connected circuit then I started placing them up onto the layout starting with USB-C and the ESP32 module then I placed the 2 Voltage regulator and other components one by one at the end after few alteration , I made sure that there is enough space for proper and clean routs then I added a text logo and connecting holes and this is how the PCB looks <br> <img width="577" height="667" alt="Screenshot 2026-12-21 211841" src="https://github.com/user-attachments/assets/bdc544d0-93a8-4e96-8ec3-f05dbbd736aa" />
+ <br><img width="882" height="680" alt="Screenshot 2026-12-21 211936" src="https://github.com/user-attachments/assets/dd5e6e87-39d2-469a-89bf-76531ac5ad68" />
+ <br>
+
 
 
 
